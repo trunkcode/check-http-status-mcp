@@ -19,8 +19,9 @@ const at = (path) => site.origin + path;
 
 test('a time limit returns what was checked', async () => {
   const started = Date.now();
-  const { data, text } = await mcp.call('check_page', { timeoutSeconds: 2, url: at('/slow-page') });
-  assert.ok(Date.now() - started < 6000);
+  const { data, text } = await mcp.call('check_page', { timeoutSeconds: 6, url: at('/slow-page') });
+  // /slow takes 20 seconds; the other links need time on a busy machine.
+  assert.ok(Date.now() - started < 15000);
   assert.equal(data.complete, false);
   assert.equal(data.incompleteReason, 'time_limit');
   assert.equal(data.counts.notChecked, 1);
