@@ -1,7 +1,7 @@
 {
   "name": "check-http-status-mcp",
   "description": "MCP server that lets AI tools find broken links, redirect chains and blocked pages, then recheck the ones they fixed.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "mcpName": "io.github.trunkcode/check-http-status-mcp",
   "type": "module",
   "bin": {

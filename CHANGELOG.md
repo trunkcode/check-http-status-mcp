@@ -1,5 +1,13 @@
 # check-http-status-mcp changelog
 
+## 1.0.1 - Dec 31, 2026
+
+### Changed
+
+- Tested with the Cursor and Codex CLIs. The README explains how to approve the server in Cursor and how to have every page checked
+- The MCP registry listing has an icon and a clearer description
+- The README has a banner and badges
+
 ## 1.0.0 - Dec 31, 2026
 
 ### New
