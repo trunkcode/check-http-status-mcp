@@ -19,7 +19,7 @@ It runs on your own machine, so it can check local dev servers and staging sites
 
 ## Setup
 
-Requires Node.js 20 or newer. The Cursor and Codex setups below haven't been tested yet.
+Requires Node.js 20 or newer. Tested with Claude Code, the Cursor CLI and the Codex CLI.
 
 ### Claude Code
 
@@ -42,6 +42,8 @@ Add to `.cursor/mcp.json` in your project, or `~/.cursor/mcp.json` for every pro
 }
 ```
 
+Cursor asks you to approve the server first. In the Cursor CLI, run `agent mcp enable check-http-status`.
+
 ### Codex
 
 Add to `~/.codex/config.toml`:
@@ -52,7 +54,7 @@ command = "npx"
 args = ["-y", "check-http-status-mcp"]
 ```
 
-Then ask, for example: *"Check the links on http://localhost:3000/docs and fix the broken ones."*
+Then ask, for example: *"Check the links on http://localhost:3000/docs and fix the broken ones."* To check every page, ask for the whole site.
 
 ## Tools
 
