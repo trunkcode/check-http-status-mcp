@@ -1,0 +1,25 @@
+{
+	"name": "check-http-status-mcp",
+	"platform": "npm",
+	"description": "MCP server that lets AI tools find broken links, redirect chains and blocked pages, then recheck the ones they fixed.",
+	"tagline": "Let AI tools find and fix broken links",
+	"accent": "#FDE047",
+	"author": {
+		"name": "TrunkCode",
+		"url": "https://www.trunkcode.com/"
+	},
+	"homepage": "https://github.com/trunkcode/check-http-status-mcp",
+	"repo": "trunkcode/check-http-status-mcp",
+	"topics": [
+		"mcp",
+		"mcp-server",
+		"model-context-protocol",
+		"broken-links",
+		"link-checker",
+		"http-status",
+		"redirect-chain",
+		"crawler",
+		"nodejs"
+	],
+	"license": "MIT"
+}

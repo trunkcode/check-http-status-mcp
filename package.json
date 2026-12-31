@@ -1,0 +1,54 @@
+{
+  "name": "check-http-status-mcp",
+  "description": "MCP server that lets AI tools find broken links, redirect chains and blocked pages, then recheck the ones they fixed.",
+  "version": "1.0.0",
+  "mcpName": "io.github.trunkcode/check-http-status-mcp",
+  "type": "module",
+  "bin": {
+    "check-http-status-mcp": "bin/check-http-status-mcp.js"
+  },
+  "files": [
+    "LICENSE",
+    "bin/*",
+    "lib/*"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "lint": "eslint .",
+    "test": "node --test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/trunkcode/check-http-status-mcp.git"
+  },
+  "keywords": [
+    "mcp",
+    "mcp server",
+    "model context protocol",
+    "link checker",
+    "broken links",
+    "http status",
+    "redirect chain",
+    "crawler",
+    "404"
+  ],
+  "author": "TrunkCode (https://www.trunkcode.com/)",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/trunkcode/check-http-status-mcp/issues"
+  },
+  "homepage": "https://github.com/trunkcode/check-http-status-mcp",
+  "dependencies": {
+    "@modelcontextprotocol/server": "^2.6.0",
+    "check-http-status": "^2.3.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@modelcontextprotocol/client": "^2.6.0",
+    "eslint": "^10.11.0",
+    "globals": "^17.13.0"
+  }
+}
