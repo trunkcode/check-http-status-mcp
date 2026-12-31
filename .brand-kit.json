@@ -3,7 +3,7 @@
 	"platform": "npm",
 	"description": "MCP server that lets AI tools find broken links, redirect chains and blocked pages, then recheck the ones they fixed.",
 	"tagline": "Let AI tools find and fix broken links",
-	"accent": "#FDE047",
+	"accent": "#FF8A70",
 	"author": {
 		"name": "TrunkCode",
 		"url": "https://www.trunkcode.com/"

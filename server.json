@@ -2,7 +2,14 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.trunkcode/check-http-status-mcp",
   "title": "Check HTTP Status",
-  "description": "Find broken links, redirect chains and blocked pages, then recheck the ones you fixed.",
+  "description": "Let AI tools find broken links, redirect chains and blocked pages, then recheck the ones they fixed.",
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/trunkcode/check-http-status-mcp/main/design/icon.png",
+      "mimeType": "image/png",
+      "sizes": ["256x256"]
+    }
+  ],
   "repository": {
     "url": "https://github.com/trunkcode/check-http-status-mcp",
     "source": "github"

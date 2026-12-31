@@ -1,6 +1,13 @@
-# check-http-status-mcp
+![check-http-status-mcp](https://raw.githubusercontent.com/trunkcode/check-http-status-mcp/main/.github/assets/banner.png)
 
-Lets AI tools such as Claude Code, Cursor and Codex check links while they write or edit content. An [MCP](https://modelcontextprotocol.io/) server for [check-http-status](https://github.com/trunkcode/check-http-status).
+MCP server that lets AI tools find broken links, redirect chains and blocked pages, then recheck the ones they fixed.
+
+[![npm version][npm-image]][npm-url]
+[![CI][ci-image]][ci-url]
+[![License][license-image]][license-url]
+[![Downloads][downloads-image]][npm-url]
+
+For Claude Code, Cursor, Codex and other tools that support [MCP](https://modelcontextprotocol.io/). Powered by [check-http-status](https://github.com/trunkcode/check-http-status).
 
 - **Where was it found?** Every broken link comes with the pages and link text it was found on.
 - **Redirect chains:** every hop, with loops reported as broken.
@@ -85,3 +92,11 @@ Set these environment variables for the server. The password can't be passed to 
 ## License
 
 [MIT](LICENSE)
+
+[npm-image]: https://img.shields.io/npm/v/check-http-status-mcp
+[npm-url]: https://www.npmjs.com/package/check-http-status-mcp
+[downloads-image]: https://img.shields.io/npm/dm/check-http-status-mcp
+[license-image]: https://img.shields.io/npm/l/check-http-status-mcp
+[license-url]: https://github.com/trunkcode/check-http-status-mcp/blob/main/LICENSE
+[ci-image]: https://github.com/trunkcode/check-http-status-mcp/actions/workflows/ci.yml/badge.svg
+[ci-url]: https://github.com/trunkcode/check-http-status-mcp/actions/workflows/ci.yml
