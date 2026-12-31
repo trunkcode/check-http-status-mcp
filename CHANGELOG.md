@@ -1,6 +1,6 @@
 # check-http-status-mcp changelog
 
-## 1.0.0 - Unreleased
+## 1.0.0 - Dec 31, 2026
 
 ### New
 
